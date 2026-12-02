@@ -1,4 +1,1 @@
-First line
-Second line
-this is branch testing
-this is merge confilicts
+this is feature merge conflict
